@@ -1,0 +1,23 @@
+# On ignore TOUT par défaut
+*
+
+# ...sauf les dossiers, pour pouvoir les explorer
+!*/
+
+# ...et sauf ces types de fichiers qu'on veut garder
+!*.c
+!*.h
+!*.py
+!*.html
+!*.css
+!*.js
+!*.md
+!.gitignore
+
+# Sécurité en plus, au cas où
+.DS_Store
+Icon?
+*.dSYM/
+dSYm/
+__pycache__/
+*.pyc
